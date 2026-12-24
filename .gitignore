@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# Personal notes
+/TODO.local.md
+
+# Build artifacts
+/dist/
+/objects/
+/build/objects/
+/build/dmg/
+/build/*.dictionary
+/build/Persian-English-Dictionary.xml
+/build/Info.generated.plist
+/build/.built
+
+# Compiled dictionary bundles are release artifacts, never source
+*.dictionary
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Bootstrap inputs, archived outside the repository.
+# data/ contains the split source XML once the split is done.
+/data/Dictionary-backup.xml
+/data/Persian-English-Dictionary.xml
+
+# Promo video: source stays, renders and the embedded font don't
+/promo/node_modules/
+/promo/build/
+/promo/shots/
+/promo/shots-fa/
+/promo/music.wav
+/promo/doran.css
+/promo/promo-*.mp4

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>English</string>
+	<key>DCSDictionaryFrontMatterReferenceID</key>
+	<string>front_back_matter</string>
+	<key>CFBundleIdentifier</key>
+	<string>Persian-English-Dictionary</string>
+	<key>CFBundleDisplayName</key>
+	<string>Persian English Dictionary - فرهنگ‌نامه فارسی انگلیسی</string>
+	<key>CFBundleName</key>
+	<string>Persian-English-Dictionary</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>DCSDictionaryCopyright</key>
+	<string>Cleanup, structure and styling © 2026 Mehdi Askari. Content © original authors (Babylon, MHM, Wiktionary, shirin-manzari dataset).</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Cleanup, structure and styling © 2026 Mehdi Askari. Content © original authors (Babylon, MHM, Wiktionary, shirin-manzari dataset).</string>
+	<key>DCSDictionaryManufacturerName</key>
+	<string>Mehdi Askari</string>
+	<key>DCSDictionaryDefaultPrefs</key>
+	<dict/>
+	<key>DCSDictionaryUseSystemAppearance</key>
+	<true/>
+</dict>
+</plist>
