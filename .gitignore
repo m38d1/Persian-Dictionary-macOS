@@ -35,3 +35,7 @@ __pycache__/
 /promo/music.wav
 /promo/doran.css
 /promo/promo-*.mp4
+
+# CS/AI dictionary import intermediates
+cs_dictionary.csv
+cs_table.csv
